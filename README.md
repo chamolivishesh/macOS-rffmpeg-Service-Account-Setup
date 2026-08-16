@@ -4,7 +4,7 @@ A Bash script that creates a dedicated, least-privilege `rffmpeg` service accoun
 
 ## Why is this required?
 
-Application servers such as **Jellyfin** running on low-end hardware (or in Docker/OrbStack) can use FFmpeg processing on your macOS for tasks such as video transcoding, remuxing, and hardware-accelerated media processing.
+Application servers such as **Jellyfin** running on low-end hardware (or in Docker/OrbStack) can use your Mac's raw processing power for performing FFmpeg tasks remotely over the network such as video transcoding, remuxing, and hardware-accelerated media processing.
 
 Instead of allowing a remote application or service to access your Mac using a personal or administrator account, this script creates a dedicated `rffmpeg` account with minimal privileges.
 
