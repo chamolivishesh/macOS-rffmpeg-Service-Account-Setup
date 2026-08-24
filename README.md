@@ -1,6 +1,6 @@
 # macOS rffmpeg Service Account Setup
 
-A Bash script that creates a dedicated, least-privilege `rffmpeg` service account on macOS for running FFmpeg remotely.
+A Bash script that creates a dedicated, least-privilege `rffmpeg` service account on macOS for running FFmpeg remotely (using the Mac's processing power).
 
 ## Why is this required?
 
